@@ -2,7 +2,7 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/tanjeem180hz/Dead-Sleep/raw/main/release/DeadSleep-v1.0.0.apk",
-  "apkSha256": "ADF535991BBCE3485F86D5B6C068804539BC6E9D6922FCE0CFD31495CDBD2594",
+  "apkSha256": "C4953E192777111D9121FE4C18475C7AEA8A58C744B895AADE47744E8CAE3727",
   "forceUpdate": true,
   "title": "Dead Sleep Mandatory Update 🚀",
   "releaseNotes": "• Real-time Live Device Clock on Home Screen\n• 12-Hour (AM/PM) and 24-Hour System Clock Support\n• Fixed Alarm Screen Clock and Midnight Schedule Math\n• Automatic GitHub Update System with Mandatory Installation",
